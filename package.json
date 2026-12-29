@@ -1,0 +1,16 @@
+{
+  "name": "morning-brief",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "demo": "node src/index.js --demo",
+    "start": "node --env-file-if-exists=.env src/index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "csv-parse": "^6.2.1"
+  }
+}

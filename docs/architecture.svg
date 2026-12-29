@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="304" viewBox="0 0 920 304" role="img" aria-labelledby="title">
+  <title id="title">От CSV к сводке в Telegram</title>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path fill="#526c85" d="M0 0L6 3L0 6Z"/></marker>
+  </defs>
+  <rect width="920" height="304" rx="18" fill="#f3f6fa"/>
+  <g fill="none" stroke="#526c85" stroke-width="2.5" marker-end="url(#arrow)">
+    <path d="M198 76H244"/><path d="M472 76H519"/><path d="M472 76H495V225H519"/>
+    <path d="M708 76H732V146H754"/><path d="M708 225H732V160H754"/>
+    <path d="M825 202V277H443V267"/><path d="M245 225H199"/>
+  </g>
+  <g fill="#dce8f8">
+    <rect x="22" y="34" width="176" height="84" rx="12"/>
+    <rect x="245" y="34" width="227" height="84" rx="12"/>
+    <rect x="755" y="104" width="140" height="98" rx="12"/>
+    <rect x="245" y="183" width="227" height="84" rx="12"/>
+    <rect x="520" y="34" width="188" height="84" rx="12" fill="#d4f1e7"/>
+    <rect x="520" y="183" width="188" height="84" rx="12" fill="#fce8cc"/>
+    <rect x="22" y="183" width="176" height="84" rx="12" fill="#155c93"/>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="17" text-anchor="middle" fill="#17344d">
+    <g font-weight="bold">
+      <text x="110" y="71">sales.csv</text><text x="358" y="71">Анализ продаж</text>
+      <text x="614" y="71">Правила</text><text x="614" y="220">GigaChat · Cloud.ru</text>
+      <text x="825" y="147">Проверка</text><text x="358" y="220">Копия сводки</text>
+      <text fill="white" x="110" y="220">Telegram</text>
+    </g>
+    <g font-size="15">
+      <text x="110" y="94">12 товаров × 2–3 дня</text><text x="358" y="94">Расчёты и приоритеты</text>
+      <text x="614" y="94">По умолчанию</text><text x="614" y="243">Только с --ai</text>
+      <text x="825" y="170">рекомендаций</text><text x="358" y="243">output/latest.txt</text>
+      <text x="110" y="243" fill="white">Чат менеджера</text>
+    </g>
+  </g>
+</svg>
